@@ -1,0 +1,26 @@
+name: Suggest a platform
+description: Add a place to launch, or correct one that is listed
+title: "Suggest: "
+body:
+  - type: input
+    id: name
+    attributes: {label: Platform name}
+    validations: {required: true}
+  - type: input
+    id: submit
+    attributes: {label: Submit page URL}
+    validations: {required: true}
+  - type: textarea
+    id: pricing
+    attributes: {label: Pricing, description: "What it costs, with a link to the platform's own page that shows it."}
+    validations: {required: true}
+  - type: textarea
+    id: link
+    attributes: {label: Link type and how you checked it, description: "The URL of an existing listing and the rel value of its link to the product. Write Unknown if you couldn't check."}
+    validations: {required: true}
+  - type: checkboxes
+    id: own
+    attributes:
+      label: Disclosure
+      options:
+        - label: I run or work for this platform

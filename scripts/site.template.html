@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome Launch Platforms: {{total}} places to launch your startup</title>
+<meta name="description" content="{{total}} places to launch your startup, side project or SaaS, each checked on its own site for pricing, link type and submission rules. Search and filter by category.">
+<link rel="canonical" href="{{site}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Awesome Launch Platforms">
+<meta property="og:title" content="Awesome Launch Platforms">
+<meta property="og:description" content="Every place worth launching your product, with what it costs and what you get.">
+<meta property="og:url" content="{{site}}">
+<meta property="og:image" content="{{site}}og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Awesome Launch Platforms: every place worth launching your product">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b5d4e'/%3E%3Cpath d='M9 20l7-9 7 9' fill='none' stroke='%23fff' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#f6f8f7;--panel:#fff;--ink:#14211d;--soft:#53645e;--line:#d9e1de;--accent:#0b5d4e;--mark:#dff1ea}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1614;--panel:#16201d;--ink:#e6eeeb;--soft:#9db0a9;--line:#29372f;--accent:#6fd3b8;--mark:#17372f}}
+*{box-sizing:border-box}
+html{scroll-padding-top:5.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:76rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--accent);text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+header.wrap{padding-block:3.5rem 2rem}
+h1{font-size:clamp(2rem,5vw,3.25rem);line-height:1.08;letter-spacing:-.025em;margin:0 0 .75rem;text-wrap:balance}
+header p{font-size:1.125rem;color:var(--soft);max-width:42rem;margin:0}
+.featured{background:var(--mark);border-radius:12px;padding:1.25rem 1.5rem;margin-bottom:1.5rem}
+.featured h2{font-size:1.375rem;margin:0 0 .25rem}
+.featured h2 span{font-size:.875rem;font-weight:500;color:var(--soft);margin-left:.5rem}
+.featured p{margin:0;max-width:52rem}
+form{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:.75rem 0}
+form .wrap{display:flex;flex-wrap:wrap;gap:.625rem 1rem;align-items:center}
+input[type=search],select{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:8px;height:2.75rem;padding:0 .75rem;min-width:0}
+input[type=search]{flex:1 1 16rem}
+label.check{display:flex;gap:.5rem;align-items:center;min-height:2.75rem;cursor:pointer}
+label.check input{width:1.125rem;height:1.125rem;accent-color:var(--accent)}
+output{color:var(--soft);font-variant-numeric:tabular-nums;margin-left:auto}
+section{margin:2.5rem 0}
+section h2{font-size:1.375rem;letter-spacing:-.01em;margin:0}
+.n{color:var(--soft);font-weight:400;font-variant-numeric:tabular-nums}
+section>p{color:var(--soft);margin:.125rem 0 .75rem}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.9375rem}
+thead th{font-size:.8125rem;font-weight:500;color:var(--soft)}
+th,td{text-align:left;vertical-align:top;padding:.7rem 1rem .7rem 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+thead th:nth-child(1){width:16%}thead th:nth-child(2){width:28%}thead th:nth-child(3){width:16%}thead th:nth-child(4){width:9%}
+tbody th{font-weight:600}
+.free{color:var(--accent);font-weight:500}
+small{display:block;font-size:.8125rem;font-weight:400;color:var(--soft)}
+.type,.notes{color:var(--soft)}
+.lbl{display:none}
+[hidden]{display:none!important}
+#none{padding:3rem 0}
+button{font:inherit;color:var(--accent);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+footer.wrap{border-top:1px solid var(--line);margin-top:3rem;padding-block:1.5rem 3rem;color:var(--soft)}
+footer p{margin:.25rem 0;max-width:52rem}
+@media (max-width:52rem){
+header.wrap{padding-block:2rem 1.5rem}
+thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+table,tbody{display:block}
+tbody tr{display:flex;flex-wrap:wrap;gap:.125rem .875rem;padding:.875rem 0;border-bottom:1px solid var(--line)}
+tbody th,tbody td{border:0;padding:0}
+tbody th,.what,.notes{flex:1 0 100%}
+tbody th{font-size:1.0625rem}
+.lbl{display:inline}
+small{display:inline;margin-left:.375rem}
+html{scroll-padding-top:9rem}
+select{flex:1 1 9rem}
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+<h1>Awesome Launch Platforms</h1>
+<p>Every place worth launching your product, with what it costs and what you get. {{total}} platforms, last checked <time datetime="{{lastChecked}}">{{lastChecked}}</time>.</p>
+</header>
+<main>
+<div class="wrap">
+<div class="featured">
+<h2><a href="https://shipx.live">ShipX</a><span>Featured</span></h2>
+<p>Weekly launchpad for indie makers and SaaS founders. Launch free or Premium, collect upvotes and reach early adopters. Ranking ignores follower count and <a href="https://shipx.live/how-it-works#ranking">the formula is public</a>. Free.</p>
+</div>
+</div>
+<form id="filters" role="search" hidden>
+<div class="wrap">
+<input type="search" id="q" placeholder="Search platforms" aria-label="Search platforms" autocomplete="off">
+<select id="cat" aria-label="Category">
+<option value="">All categories</option>
+{{options}}
+</select>
+<label class="check"><input type="checkbox" id="free"> Free only</label>
+<output id="count" aria-live="polite">{{total}} platforms</output>
+</div>
+</form>
+<div class="wrap" id="list">
+{{sections}}
+<p id="none" hidden>No platforms match. <button type="button" id="reset">Clear filters</button></p>
+</div>
+</main>
+<footer class="wrap">
+<p>Missing something, or found a mistake? <a href="{{repo}}/blob/main/CONTRIBUTING.md">Suggest a change on GitHub</a>. The data is free to use: <a href="platforms.json">platforms.json</a> (CC0).</p>
+<p>Link type is what we saw on an existing listing. "Unknown" means we couldn't inspect one, or the link goes through a redirect.</p>
+<p>ShipX is made by the maintainer of this list. No affiliate links.</p>
+</footer>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var form = $('filters'), q = $('q'), cat = $('cat'), free = $('free');
+  var sections = [].slice.call(document.querySelectorAll('section[data-category]')).map(function (el) {
+    return { el: el, n: el.querySelector('.n'), rows: [].slice.call(el.querySelectorAll('tbody tr')).map(function (tr) {
+      return { el: tr, free: tr.dataset.free === '1', text: tr.textContent.toLowerCase() };
+    }) };
+  });
+  function apply() {
+    var words = q.value.toLowerCase().split(/\s+/).filter(Boolean), total = 0;
+    sections.forEach(function (s) {
+      var shown = 0, inCat = !cat.value || cat.value === s.el.dataset.category;
+      s.rows.forEach(function (r) {
+        var ok = inCat && (!free.checked || r.free) && words.every(function (w) { return r.text.indexOf(w) > -1; });
+        r.el.hidden = !ok;
+        if (ok) shown++;
+      });
+      s.el.hidden = !shown;
+      s.n.textContent = shown;
+      total += shown;
+    });
+    $('count').textContent = total + (total === 1 ? ' platform' : ' platforms');
+    $('none').hidden = total > 0;
+    var p = new URLSearchParams();
+    if (q.value) p.set('q', q.value);
+    if (cat.value) p.set('category', cat.value);
+    if (free.checked) p.set('free', '1');
+    history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : '') + location.hash);
+  }
+  var start = new URLSearchParams(location.search);
+  q.value = start.get('q') || '';
+  cat.value = start.get('category') || '';
+  if (cat.selectedIndex < 0) cat.value = '';
+  free.checked = start.get('free') === '1';
+  form.hidden = false;
+  form.addEventListener('input', apply);
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  $('reset').addEventListener('click', function () { q.value = ''; cat.value = ''; free.checked = false; apply(); q.focus(); });
+  apply();
+})();
+</script>
+</body>
+</html>

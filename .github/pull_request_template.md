@@ -1,0 +1,5 @@
+- Submit page URL:
+- Pricing, and the page that shows it:
+- How I checked the link type (listing URL and `rel` value):
+- [ ] I edited `data/platforms.json` and ran `node scripts/build-readme.js`
+- [ ] I run or work for this platform (that's fine, just say so)
