@@ -86,22 +86,18 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, 
 const link = (p) => (p.name === FEATURED
   ? `<a href="${esc(p.url)}">${esc(p.name)}</a>`
   : `<a href="${esc(p.url)}" rel="noopener">${esc(p.name)}</a>`);
-const row = (p) => `<tr data-free="${isFree(p) ? 1 : 0}">
-<th scope="row">${link(p)}</th>
-<td class="what">${esc(p.description)}</td>
-<td class="price${isFree(p) ? ' free' : ''}">${esc(p.pricing)}${p.price ? `<small>${esc(p.price)}</small>` : ''}</td>
-<td class="type"><span class="lbl">Link: </span>${esc(p.link_type)}</td>
-<td class="notes">${esc(p.notes)}</td>
-</tr>`;
+const badge = (p) => (isFree(p) ? 'badge badge-free' : 'badge badge-outline');
+const row = (p) => `<li class="row" data-free="${isFree(p) ? 1 : 0}">
+<div class="row-top"><h3>${link(p)}</h3><div class="meta">${p.price ? `<span>${esc(p.price)}</span>` : ''}<span>${p.link_type === 'Unknown' ? 'Link type unknown' : `${esc(p.link_type)} link`}</span><span class="${badge(p)}">${esc(p.pricing)}</span></div></div>
+<p class="desc">${esc(p.description)}</p>
+<p class="notes">${esc(p.notes)}</p>
+</li>`;
 const siteSections = CATEGORIES.map(([c, intro]) => `<section id="${slug(c)}" data-category="${slug(c)}">
 <h2>${esc(c)} <span class="n">${inCategory(c).length}</span></h2>
 <p>${esc(intro)}</p>
-<table>
-<thead><tr><th scope="col">Platform</th><th scope="col">What it is</th><th scope="col">Pricing</th><th scope="col">Link type</th><th scope="col">Notes</th></tr></thead>
-<tbody>
+<ul class="feed">
 ${inCategory(c).map(row).join('\n')}
-</tbody>
-</table>
+</ul>
 </section>`).join('\n');
 const options = CATEGORIES.map(([c]) => `<option value="${slug(c)}">${esc(c)} (${inCategory(c).length})</option>`).join('\n');
 const html = fill(read('scripts/site.template.html'), { ...shared, options, sections: siteSections });
