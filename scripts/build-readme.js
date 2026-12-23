@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Builds README.md, docs/index.html, docs/platforms.json and docs/sitemap.xml from data/platforms.json.
+// Builds README.md and docs/platforms.json from data/platforms.json. The web version is https://shipx.live/launch-platforms.
 // Usage: node scripts/build-readme.js          write the files
 //        node scripts/build-readme.js --check  exit 1 if the files are out of date
 const fs = require('fs');
@@ -7,7 +7,7 @@ const path = require('path');
 
 const root = path.join(__dirname, '..');
 const read = (f) => fs.readFileSync(path.join(root, f), 'utf8');
-const SITE = 'https://suhailroushan13.github.io/awesome-launch-platforms/';
+const SITE = 'https://shipx.live/launch-platforms';
 const REPO = 'https://github.com/suhailroushan13/awesome-launch-platforms';
 const FEATURED = 'ShipX';
 
@@ -61,7 +61,6 @@ const inCategory = (c) => platforms
 
 const lastChecked = platforms.map((p) => p.last_checked).sort().pop();
 const slug = (s) => s.toLowerCase().replace(/[^\w\s-]/g, '').replace(/\s/g, '-');
-const isFree = (p) => p.pricing.startsWith('Free');
 const price = (p) => (p.price ? `${p.pricing} (${p.price})` : p.pricing);
 
 // README
@@ -78,38 +77,11 @@ const fill = (template, values) => template.replace(/\{\{(\w+)\}\}/g, (m, k) => 
   if (!(k in values)) throw new Error(`No value for ${m}`);
   return values[k];
 });
-const shared = { site: SITE, repo: REPO, lastChecked, total: String(platforms.length) };
-const readme = fill(read('scripts/readme.template.md'), { ...shared, toc, sections });
-
-// Site
-const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const link = (p) => (p.name === FEATURED
-  ? `<a href="${esc(p.url)}">${esc(p.name)}</a>`
-  : `<a href="${esc(p.url)}" rel="noopener">${esc(p.name)}</a>`);
-const badge = (p) => (isFree(p) ? 'badge badge-free' : 'badge badge-outline');
-const row = (p) => `<li class="row" data-free="${isFree(p) ? 1 : 0}">
-<div class="row-top"><h3>${link(p)}</h3><div class="meta">${p.price ? `<span>${esc(p.price)}</span>` : ''}<span>${p.link_type === 'Unknown' ? 'Link type unknown' : `${esc(p.link_type)} link`}</span><span class="${badge(p)}">${esc(p.pricing)}</span></div></div>
-<p class="desc">${esc(p.description)}</p>
-<p class="notes">${esc(p.notes)}</p>
-</li>`;
-const siteSections = CATEGORIES.map(([c, intro]) => `<section id="${slug(c)}" data-category="${slug(c)}">
-<h2>${esc(c)} <span class="n">${inCategory(c).length}</span></h2>
-<p>${esc(intro)}</p>
-<ul class="feed">
-${inCategory(c).map(row).join('\n')}
-</ul>
-</section>`).join('\n');
-const options = CATEGORIES.map(([c]) => `<option value="${slug(c)}">${esc(c)} (${inCategory(c).length})</option>`).join('\n');
-const html = fill(read('scripts/site.template.html'), { ...shared, options, sections: siteSections });
-const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${SITE}</loc><lastmod>${lastChecked}</lastmod></url></urlset>
-`;
+const readme = fill(read('scripts/readme.template.md'), { site: SITE, repo: REPO, lastChecked, toc, sections });
 
 const outputs = {
   'README.md': readme,
-  'docs/index.html': html,
   'docs/platforms.json': `${JSON.stringify(platforms, null, 2)}\n`,
-  'docs/sitemap.xml': sitemap,
 };
 const check = process.argv.includes('--check');
 let stale = false;

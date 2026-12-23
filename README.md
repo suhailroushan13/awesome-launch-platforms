@@ -21,7 +21,7 @@ Every place worth launching your product, with what it costs and what you get.
 - [How to launch with a small audience](#how-to-launch-with-a-small-audience)
 - [Contributing](#contributing)
 
-Prefer search and filters? Use the [web version](https://suhailroushan13.github.io/awesome-launch-platforms/).
+Prefer search and filters? Use the [web version](https://shipx.live/launch-platforms).
 
 **How to read the tables**
 
