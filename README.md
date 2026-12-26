@@ -11,7 +11,7 @@ Every place worth launching your product, with what it costs and what you get.
 ## Contents
 
 - [Launch platforms](#launch-platforms) (31)
-- [Startup directories](#startup-directories) (13)
+- [Startup directories](#startup-directories) (14)
 - [SaaS and software directories](#saas-and-software-directories) (18)
 - [AI tool directories](#ai-tool-directories) (19)
 - [Developer communities](#developer-communities) (10)
@@ -85,6 +85,7 @@ Profiles and listings for new companies and products.
 | [Startup List](https://startup-list.org) | Directory of startups, AI tools and SaaS with reviews and competitor tracking | Free + paid boost (from £49 per week) | Dofollow | Free plan allows 1 listing per account; paid plans add pinned or featured placement |
 | [StartupList Africa](https://www.startuplist.africa) | Database of African startups, investors and funding rounds | Free | Nofollow | For companies with an African company or founder connection. Account required; the team verifies each profile |
 | [Dealroom](https://dealroom.co) | Startup and investment database where founders can claim a company profile | Free | Unknown | Submissions are manually verified before publication. Claiming a profile is free; data access is a separate paid product |
+| [ListYour.app](https://listyour.app/) | Verified-revenue leaderboard, acquisition marketplace, and launch directory for indie apps | Free + paid boost (Optional $1 founding dofollow link) | Nofollow | Free listing at https://listyour.app/connect. Standard listing links observed with rel nofollow; a verified listing linked out without nofollow. I run this platform. |
 | [Startup Stash](https://startupstash.com) | Edited directory of startup tools with shortlists and alternatives pages | Paid only (from $299 one-time) | Dofollow | Editor review usually within 48 hours; paid plans refunded if declined. A $19 editor review only gets you considered |
 
 ## SaaS and software directories
@@ -219,7 +220,7 @@ Know a place that's missing, or spotted something out of date? Read [CONTRIBUTIN
 
 ShipX is made by the maintainer of this list. No other platform paid or asked to be here, and there are no affiliate links.
 
-Last checked: 2026-12-23
+Last checked: 2026-12-26
 
 ## License
 

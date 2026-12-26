@@ -484,6 +484,17 @@
     "last_checked": "2026-12-23"
   },
   {
+    "name": "ListYour.app",
+    "url": "https://listyour.app/",
+    "category": "Startup directories",
+    "description": "Verified-revenue leaderboard, acquisition marketplace, and launch directory for indie apps",
+    "pricing": "Free + paid boost",
+    "price": "Optional $1 founding dofollow link",
+    "link_type": "Nofollow",
+    "notes": "Free listing at https://listyour.app/connect. Standard listing links observed with rel nofollow; a verified listing linked out without nofollow. I run this platform.",
+    "last_checked": "2026-12-26"
+  },
+  {
     "name": "SaaSHub",
     "url": "https://www.saashub.com",
     "category": "SaaS and software directories",
