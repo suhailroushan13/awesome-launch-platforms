@@ -10,7 +10,7 @@ Every place worth launching your product, with what it costs and what you get.
 
 ## Contents
 
-- [Launch platforms](#launch-platforms) (31)
+- [Launch platforms](#launch-platforms) (32)
 - [Startup directories](#startup-directories) (13)
 - [SaaS and software directories](#saas-and-software-directories) (18)
 - [AI tool directories](#ai-tool-directories) (19)
@@ -58,6 +58,7 @@ Weekly or daily launch boards.
 | [IndieHunt](https://indiehunt.io) | Week-long launch competition for indie projects, starting each Monday | Free + paid boost ($29 per launch) | Nofollow | Free launch requires their badge or backlink; top 3 can earn a dofollow link |
 | [SemiLaunch](https://semilaunch.com) | Weekly launch board for makers that accepts any kind of product, not only software | Free + paid boost ($15 one-time) | Dofollow | One free launch per product, 15 free spots a week; nearest free week was Feb 22 |
 | [Launchpadly](https://launchpadly.co) | Startup directory with a weekly launch board ranked by community upvotes | Free + paid boost (from $9) | Nofollow | Free listings reviewed in 1 to 3 days and need their badge; paid tiers get dofollow links |
+| [Digivated](https://digivated.com/submit) | Daily indie launch board with leaderboard and permanent product pages | Free + paid boost ($1 one-time) | Dofollow | Free queue up to 5 a day, live 30 days, no badge; Instant Launch live today, dofollow |
 | [Launch Vault](https://www.launchvault.dev) | Startup launch platform with weekly Monday launches and a top 3 ranking | Free + paid boost ($9.99 one-time) | Unknown | 25 free slots a week, needing a badge and Domain Rating 10+; outbound links go through a redirect |
 | [Firsto](https://firsto.co) | Daily launch board for indie products with permanent product pages | Free + paid boost (from $19.90 per launch) | Nofollow | Free queue about 180 days, 5 free launches a day; free dofollow link only with a daily top 3 finish plus badge |
 | [Aura++](https://auraplusplus.com) | Daily launch board for tech products with voting and project pages | Free + paid boost (from $29 per launch) | Nofollow | 5 free slots a day, scheduled up to 365 days out; free dofollow link needs a daily top 3 finish and their badge |
