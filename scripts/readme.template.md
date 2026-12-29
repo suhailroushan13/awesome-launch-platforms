@@ -38,7 +38,7 @@ Know a place that's missing, or spotted something out of date? Read [CONTRIBUTIN
 
 ShipX is made by the maintainer of this list. No other platform paid or asked to be here, and there are no affiliate links.
 
-Last checked: {{lastChecked}}
+Every entry was checked on or after {{checkedSince}}. Each entry's own date is in `data/platforms.json`.
 
 ## License
 

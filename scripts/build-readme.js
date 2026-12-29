@@ -59,7 +59,8 @@ const inCategory = (c) => platforms
   .filter((p) => p.category === c)
   .sort((a, b) => (b.name === FEATURED) - (a.name === FEATURED) || PRICING[a.pricing] - PRICING[b.pricing]);
 
-const lastChecked = platforms.map((p) => p.last_checked).sort().pop();
+// The oldest check, so re-checking a few entries never dates the ones nobody re-read.
+const checkedSince = platforms.map((p) => p.last_checked).sort()[0];
 const slug = (s) => s.toLowerCase().replace(/[^\w\s-]/g, '').replace(/\s/g, '-');
 const price = (p) => (p.price ? `${p.pricing} (${p.price})` : p.pricing);
 
@@ -77,7 +78,7 @@ const fill = (template, values) => template.replace(/\{\{(\w+)\}\}/g, (m, k) => 
   if (!(k in values)) throw new Error(`No value for ${m}`);
   return values[k];
 });
-const readme = fill(read('scripts/readme.template.md'), { site: SITE, repo: REPO, lastChecked, toc, sections });
+const readme = fill(read('scripts/readme.template.md'), { site: SITE, repo: REPO, checkedSince, toc, sections });
 
 const outputs = {
   'README.md': readme,

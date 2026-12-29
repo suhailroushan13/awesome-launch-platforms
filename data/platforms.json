@@ -52,7 +52,7 @@
     "price": "$49 one-time",
     "link_type": "Nofollow",
     "notes": "Developer tools only. Free gets a permanent page; a spot in a weekly launch costs $49 and makes the link dofollow",
-    "last_checked": "2026-12-23"
+    "last_checked": "2026-12-29"
   },
   {
     "name": "PeerPush",
@@ -82,10 +82,10 @@
     "category": "Launch platforms",
     "description": "Daily launch board with upvotes, comments and a leaderboard",
     "pricing": "Free + paid boost",
-    "price": "from $39 one-time",
+    "price": "from $29 one-time",
     "link_type": "Dofollow",
-    "notes": "Free plan needs a Fazier badge on your homepage or footer; reviewed and listed within 30 days",
-    "last_checked": "2026-12-23"
+    "notes": "Free plan needs a Fazier badge on your homepage or footer; reviewed and listed within 30 days. Paid: Lite $29 (regular price $39), Premium $49 (regular price $69), Super $99 (regular price $139). Only the Super text says dofollow",
+    "last_checked": "2026-12-29"
   },
   {
     "name": "TinyLaunch",

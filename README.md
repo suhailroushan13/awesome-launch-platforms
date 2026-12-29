@@ -42,7 +42,7 @@ Weekly or daily launch boards.
 | [DevHunt](https://devhunt.org) | Weekly launch board for developer tools, voted on by developers | Free + paid boost ($49 one-time) | Nofollow | Developer tools only. Free gets a permanent page; a spot in a weekly launch costs $49 and makes the link dofollow |
 | [PeerPush](https://peerpush.com) | Daily product board with upvotes, plus an API and MCP server that expose its listings | Free + paid boost (from $45 one-time) | Dofollow | Free submissions wait behind paid ones, about 119 days when checked |
 | [ScrollLaunch](https://www.scrolllaunch.com) | Weekly launch board with upvotes, comments and permanent product pages | Free + paid boost ($39 one-time) | Dofollow | Free link stays dofollow only while their badge is on your site; up to 25 free listings a week |
-| [Fazier](https://fazier.com) | Daily launch board with upvotes, comments and a leaderboard | Free + paid boost (from $39 one-time) | Dofollow | Free plan needs a Fazier badge on your homepage or footer; reviewed and listed within 30 days |
+| [Fazier](https://fazier.com) | Daily launch board with upvotes, comments and a leaderboard | Free + paid boost (from $29 one-time) | Dofollow | Free plan needs a Fazier badge on your homepage or footer; reviewed and listed within 30 days. Paid: Lite $29 (regular price $39), Premium $49 (regular price $69), Super $99 (regular price $139). Only the Super text says dofollow |
 | [TinyLaunch](https://www.tinylaunch.com) | Launch board where products stay on the homepage for several days and compete for the top 3 | Free + paid boost ($39 per launch) | Nofollow | Free launches wait in a queue; dofollow link only for the top 3 or premium launches |
 | [Tiny Startups](https://www.tinystartups.com) | Curated startup launch board with a weekly leaderboard and a founder newsletter | Free + paid boost (£69 one-time) | Nofollow | Hand-reviewed. Skipping the queue costs £69; a dofollow link is a paid extra |
 | [Launch Llama](https://launchllama.co) | Weekly newsletter of new AI and developer tools, with a tool directory | Free + paid boost (from $39 one-time) | Nofollow | Free listing is reviewed and published in about 4 weeks; paid plans get a dofollow link |
@@ -219,7 +219,7 @@ Know a place that's missing, or spotted something out of date? Read [CONTRIBUTIN
 
 ShipX is made by the maintainer of this list. No other platform paid or asked to be here, and there are no affiliate links.
 
-Last checked: 2026-12-23
+Every entry was checked on or after 2026-12-23. Each entry's own date is in `data/platforms.json`.
 
 ## License
 
